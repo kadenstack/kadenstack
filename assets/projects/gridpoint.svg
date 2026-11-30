@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="108" viewBox="0 0 360 108" role="img" aria-labelledby="title desc">
+  <title id="title">GridPoint</title>
+  <desc id="desc">Warehouse planning with traffic-aware routing, demand simulation, and fleet assignment. Built with Python.</desc>
+  <style>
+    .card { fill: #fffaf8; stroke: #e4d6d5 }
+    .title { fill: #922a43; font-size: 15px; font-weight: 650 }
+    .icon { fill: none; stroke: #922a43 }
+    .detail { fill: #594d50; font-size: 13px }
+    text { font-family: system-ui, sans-serif }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #211b1e; stroke: #493940 }
+      .title { fill: #f3a1ad }
+      .icon { stroke: #f3a1ad }
+      .detail { fill: #d0bfc3 }
+    }
+  </style>
+  <rect class="card" x=".5" y=".5" width="359" height="107" rx="8"/>
+  <g class="icon" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M16 14h12v13H18a2 2 0 0 0 0 4h10v-4m-12 2V16a2 2 0 0 1 2-2m2 4h4m-4 3h4"/>
+  </g>
+  <text class="title" x="36" y="27">GridPoint</text>
+  <text class="detail" x="16" y="49">Warehouse planning with traffic-aware routing,<tspan x="16" dy="17">demand simulation, and fleet assignment.</tspan></text>
+  <circle cx="21" cy="88" r="5" fill="#a57800"/>
+  <text class="detail" x="32" y="92">Python</text>
+</svg>
