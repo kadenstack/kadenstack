@@ -2,19 +2,19 @@
   <title id="title">COMMIT-ed</title>
   <desc id="desc">Campus open-source leaderboard with a project catalog and GitHub submission verification. Built with JavaScript.</desc>
   <style>
-    .card { fill: #fffaf8; stroke: #e4d6d5 }
-    .title { fill: #922a43; font-size: 15px; font-weight: 650 }
-    .icon { fill: none; stroke: #922a43 }
-    .detail { fill: #594d50; font-size: 13px }
+    .card { fill: none; stroke: #d0d7de }
+    .title { fill: #245ca0; font-size: 15px; font-weight: 650 }
+    .icon { fill: none; stroke: #59636e }
+    .detail { fill: #59636e; font-size: 13px }
     text { font-family: system-ui, sans-serif }
     @media (prefers-color-scheme: dark) {
-      .card { fill: #211b1e; stroke: #493940 }
-      .title { fill: #f3a1ad }
-      .icon { stroke: #f3a1ad }
-      .detail { fill: #d0bfc3 }
+      .card { stroke: #363e49 }
+      .title { fill: #86b9f6 }
+      .icon { stroke: #9da7b3 }
+      .detail { fill: #9da7b3 }
     }
   </style>
-  <rect class="card" x=".5" y=".5" width="359" height="107" rx="8"/>
+  <rect class="card" x=".5" y="2.5" width="359" height="103" rx="8"/>
   <g class="icon" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M16 14h12v13H18a2 2 0 0 0 0 4h10v-4m-12 2V16a2 2 0 0 1 2-2m2 4h4m-4 3h4"/>
   </g>
